@@ -1,0 +1,7 @@
+FROM node:18
+EXPOSE 4002
+COPY . .
+COPY ../middleware ./middleware
+RUN npm install
+CMD ['npm','index.js']
+WORKDIR /apps/roller-coaster-system
